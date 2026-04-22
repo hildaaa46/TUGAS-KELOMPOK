@@ -1,4 +1,10 @@
 # TUGAS-KELOMPOK
+# AHMAD ROSIHAN EFENDI
+# M.ASROR RAMDHANI
+# M. GILANG MALIK
+# M. NUR HAPIZIN
+# M. ZAKI ISMAIL
+
 
 from collections import deque
 
